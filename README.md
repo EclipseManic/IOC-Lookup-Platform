@@ -1,16 +1,23 @@
-# IOC Lookup Platform
+<div align="center">
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11+"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/sources-33-informational?style=for-the-badge" alt="33 sources"/>
+  <img src="https://img.shields.io/badge/indicator%20types-31-6A4C93?style=for-the-badge" alt="31 indicator types"/>
+  <br/>
+  <img src="https://img.shields.io/badge/version-0.2.0-blue?style=for-the-badge" alt="Version 0.2.0"/>
+  <img src="https://img.shields.io/badge/status-alpha-orange?style=for-the-badge" alt="Alpha"/>
+  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="MIT License"/>
+</div>
 
-A self-hosted indicator-of-compromise lookup tool. Give it an IP, domain, URL,
-email address, phone number, hash, CVE or wallet address and it queries the
-threat-intelligence sources you have configured, scores what comes back, and
-shows you which sources said what.
+<br/>
 
-It is a single-user tool. It runs on your machine, stores its data in a local
-SQLite file, and binds to loopback unless you explicitly change that.
+<div align="center">
+  <h1>🔍 IOC Lookup Platform</h1>
+  <p><strong>Self-hosted indicator enrichment that never calls absence-of-data “clean”.</strong><br/>
+  Query 33 threat-intelligence sources across 31 indicator types and get an evidence-weighted verdict — with each source’s answer kept separate.</p>
+</div>
 
-**Status: alpha.** Version 0.2.0. It works and is tested, but it has not been
-hardened for hostile networks. Read the limitations below before trusting a
-verdict.
+> **Archived / alpha.** Version 0.2.0. It works and is tested, but it was never hardened for hostile networks. Read the limitations below before trusting a verdict.
 
 ---
 
